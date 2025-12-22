@@ -7,6 +7,12 @@ export default function Home() {
   const [step, setStep] = useState("input");
 
   const processUsername = () => {
+    if (input.length == 0){
+      return;
+    }
+    // first path fix.
+    // second: We then add pop-up error sgxs
+    
     let cleaned = input
       .toLowerCase()
       .replace(/@/g, "")
@@ -59,7 +65,7 @@ export default function Home() {
               color: "#fff"
             }}
           >
-            Run
+            Run hype
           </button>
         </>
       )}
