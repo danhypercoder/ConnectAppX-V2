@@ -36,7 +36,7 @@ export default function Home() {
       
       {step === "input" && (
         <>
-          <h2>Enter your username</h2>
+          <h2>⭐ Hye! Enter your username</h2>
           <p>We’ll clean it for you automatically.</p>
           <input
             type="text"
